@@ -1,0 +1,78 @@
+<?php
+/**
+ * Footer template
+ * @package pa-theme
+ */
+?>
+</div><!-- #content -->
+
+<footer class="site-footer" role="contentinfo">
+    <div class="footer-grid">
+        <div>
+            <h4><?php echo esc_html( get_bloginfo( 'name' ) ); ?></h4>
+            <p class="footer-brand-desc"><?php echo esc_html( get_bloginfo( 'description' ) ); ?></p>
+        </div>
+        <div>
+            <h4>Services</h4>
+            <ul>
+                <li><a href="<?php echo esc_url( home_url( '/love-relationships/' ) ); ?>">Love &amp; Relationships</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/career-finance/' ) ); ?>">Career &amp; Finance</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/spiritual-growth/' ) ); ?>">Spiritual Growth</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/our-advisors/' ) ); ?>">Our Advisors</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/free-question/' ) ); ?>">Free Question</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Company</h4>
+            <ul>
+                <li><a href="<?php echo esc_url( home_url( '/about/' ) ); ?>">About Us</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>">Blog</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/faq/' ) ); ?>">FAQ</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Contact</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/testimonials/' ) ); ?>">Testimonials</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Legal</h4>
+            <ul>
+                <li><a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/terms/' ) ); ?>">Terms of Service</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/disclaimer/' ) ); ?>">Disclaimer</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/cookie-policy/' ) ); ?>">Cookie Policy</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/editorial-policy/' ) ); ?>">Editorial Policy</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; <?php echo esc_html( date( 'Y' ) ); ?> <?php echo esc_html( get_bloginfo( 'name' ) ); ?>. All rights reserved.</p>
+        <p class="disclaimer">For entertainment purposes only. Not a substitute for professional advice.</p>
+    </div>
+</footer>
+
+<a href="#" class="back-to-top" id="pa-back-to-top" aria-label="Back to top">&uarr;</a>
+
+<script>
+(function() {
+    var toggle = document.getElementById('pa-nav-toggle');
+    var links = document.getElementById('pa-nav-links');
+    if (toggle && links) {
+        toggle.addEventListener('click', function() {
+            links.classList.toggle('active');
+        });
+    }
+    var btn = document.getElementById('pa-back-to-top');
+    if (btn) {
+        window.addEventListener('scroll', function() {
+            btn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+        });
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+})();
+</script>
+
+<?php wp_footer(); ?>
+</body>
+</html>

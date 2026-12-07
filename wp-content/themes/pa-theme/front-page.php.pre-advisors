@@ -1,0 +1,216 @@
+<?php
+/**
+ * Front page template — Stitch-inspired design
+ * @package pa-theme
+ */
+get_header(); ?>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-inner">
+        <div class="overline">Psychic Advice</div>
+        <h1>Clarity found in <em>quiet moments</em></h1>
+        <p><?php echo esc_html( get_bloginfo( 'description' ) ); ?></p>
+        <div class="btn-group">
+            <a href="<?php echo esc_url( home_url( '/get-advice/' ) ); ?>" class="btn btn-primary btn-lg"><?php esc_html_e( 'Get Psychic Advice Now →', 'pa-theme' ); ?></a>
+            <a href="<?php echo esc_url( home_url( '/free-question/' ) ); ?>" class="btn btn-outline"><?php esc_html_e( 'Ask a Free Question', 'pa-theme' ); ?></a>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Bar -->
+<div class="trust-bar">
+    <div class="container">
+        <div class="trust-item"><span class="icon">&#9733;</span> Expert advisors available now</div>
+        <div class="trust-item"><span class="icon">&#10003;</span> All life areas covered</div>
+        <div class="trust-item"><span class="icon">&#9829;</span> First question free</div>
+        <div class="trust-item"><span class="icon">&#128274;</span> Fully confidential</div>
+    </div>
+</div>
+
+<!-- How It Works -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <span class="overline">Simple Process</span>
+            <h2>How It Works</h2>
+            <p>Connect with a trusted advisor in three easy steps.</p>
+        </div>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h3>Choose Your Advisor</h3>
+                <p>Browse our verified advisors by specialty and find the right match for your needs.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h3>Ask Your Question</h3>
+                <p>Start a session via chat, phone, or video — your first question is free.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h3>Receive Guidance</h3>
+                <p>Get clear, grounded insights to help you move forward with confidence.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Service Topics -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <span class="overline">Areas of Guidance</span>
+            <h2>What We Can Help With</h2>
+        </div>
+        <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+            <a href="<?php echo esc_url( home_url( '/love-relationships/' ) ); ?>" class="topic-card" style="display:block;text-decoration:none;color:inherit;">
+                <div class="topic-icon">&#9829;</div>
+                <h3>Love &amp; Relationships</h3>
+                <p>Clarity on romantic connections, soulmates, and emotional healing.</p>
+                <span class="link">Explore &rarr;</span>
+            </a>
+            <a href="<?php echo esc_url( home_url( '/career-finance/' ) ); ?>" class="topic-card" style="display:block;text-decoration:none;color:inherit;">
+                <div class="topic-icon">&#9733;</div>
+                <h3>Career &amp; Finance</h3>
+                <p>Guidance on professional decisions, opportunities, and financial paths.</p>
+                <span class="link">Explore &rarr;</span>
+            </a>
+            <a href="<?php echo esc_url( home_url( '/spiritual-growth/' ) ); ?>" class="topic-card" style="display:block;text-decoration:none;color:inherit;">
+                <div class="topic-icon">&#10024;</div>
+                <h3>Spiritual Growth</h3>
+                <p>Discover your life purpose, overcome energy blocks, and align your path.</p>
+                <span class="link">Explore &rarr;</span>
+            </a>
+            <a href="<?php echo esc_url( home_url( '/our-advisors/' ) ); ?>" class="topic-card" style="display:block;text-decoration:none;color:inherit;">
+                <div class="topic-icon">&#128101;</div>
+                <h3>General Life Guidance</h3>
+                <p>Versatile readings covering family, health, decisions, and personal growth.</p>
+                <span class="link">Meet Advisors &rarr;</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Advisors -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <span class="overline">Our Team</span>
+            <h2>Featured Advisors</h2>
+            <p>Experienced, vetted psychic advisors ready to guide you.</p>
+        </div>
+        <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+            <div class="advisor-card">
+                <div class="advisor-avatar">C</div>
+                <h3>Catherine M.</h3>
+                <div class="advisor-role">Love &amp; Relationships</div>
+                <div class="advisor-stars">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</div>
+                <p>18 years of experience in romantic relationships and emotional healing.</p>
+            </div>
+            <div class="advisor-card">
+                <div class="advisor-avatar">R</div>
+                <h3>Robert H.</h3>
+                <div class="advisor-role">Career &amp; Life Path</div>
+                <div class="advisor-stars">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</div>
+                <p>12 years blending psychic insight with practical business understanding.</p>
+            </div>
+            <div class="advisor-card">
+                <div class="advisor-avatar">P</div>
+                <h3>Priya K.</h3>
+                <div class="advisor-role">Spiritual Growth</div>
+                <div class="advisor-stars">&#9733;&#9733;&#9733;&#9733;&#9734; 4.8</div>
+                <p>Gifted clairvoyant specialising in energy reading and life purpose.</p>
+            </div>
+            <div class="advisor-card">
+                <div class="advisor-avatar">T</div>
+                <h3>Thomas G.</h3>
+                <div class="advisor-role">General Life Advisor</div>
+                <div class="advisor-stars">&#9733;&#9733;&#9733;&#9733;&#9734; 4.8</div>
+                <p>15 years of versatile readings — popular with first-time seekers.</p>
+            </div>
+        </div>
+        <div style="text-align:center;margin-top:32px;">
+            <a href="<?php echo esc_url( home_url( '/our-advisors/' ) ); ?>" class="btn btn-outline">View All Advisors</a>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-title">
+            <span class="overline">Client Stories</span>
+            <h2>What Our Clients Say</h2>
+        </div>
+        <div class="card-grid">
+            <div class="testimonial">
+                <blockquote>The reading gave me the clarity I needed during an incredibly difficult time. Catherine was compassionate and remarkably accurate.</blockquote>
+                <div class="author">Sarah M. <span>&mdash; Love Reading</span></div>
+            </div>
+            <div class="testimonial">
+                <blockquote>I was skeptical at first, but Robert&rsquo;s career guidance helped me make a decision I&rsquo;m now grateful for every day.</blockquote>
+                <div class="author">James T. <span>&mdash; Career Guidance</span></div>
+            </div>
+            <div class="testimonial">
+                <blockquote>Priya helped me understand energy blocks I&rsquo;d been carrying for years. I feel lighter and more aligned with my purpose.</blockquote>
+                <div class="author">Maria L. <span>&mdash; Spiritual Growth</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Blog Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <span class="overline">Wisdom Journal</span>
+            <h2>Latest Insights</h2>
+        </div>
+        <div class="card-grid">
+            <?php
+            $recent = new WP_Query( array( 'posts_per_page' => 3, 'post_status' => 'publish' ) );
+            if ( $recent->have_posts() ) :
+                while ( $recent->have_posts() ) : $recent->the_post(); ?>
+                <article class="article-card">
+                    <?php if ( has_post_thumbnail() ) : ?>
+                        <a href="<?php the_permalink(); ?>">
+                            <?php the_post_thumbnail( 'medium_large' ); ?>
+                        </a>
+                    <?php endif; ?>
+                    <div class="article-body">
+                        <div class="category">Insight</div>
+                        <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3>
+                        <p><?php echo esc_html( get_the_excerpt() ); ?></p>
+                    </div>
+                </article>
+                <?php endwhile;
+                wp_reset_postdata();
+            else : ?>
+                <div class="article-card">
+                    <div class="article-body">
+                        <div class="category">Coming Soon</div>
+                        <h3>Wisdom Journal</h3>
+                        <p>Our advisors are preparing insightful articles on love, career, and spiritual growth. Check back soon.</p>
+                    </div>
+                </div>
+            <?php endif; ?>
+        </div>
+        <div style="text-align:center;margin-top:32px;">
+            <a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="btn btn-outline">Read the Journal</a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="overline">Take the First Step</div>
+        <h2>Ready to see clarity?</h2>
+        <p>Connect with a trusted advisor today and discover the guidance you&rsquo;ve been looking for.</p>
+        <a href="<?php echo esc_url( home_url( '/get-advice/' ) ); ?>" class="btn btn-primary btn-lg">Get Psychic Advice Now &rarr;</a>
+    </div>
+</section>
+
+<?php /* homeblocks-slot */ if ( function_exists( 'hb_render_home_blocks' ) ) { hb_render_home_blocks(); } ?>
+<?php get_footer(); ?>
